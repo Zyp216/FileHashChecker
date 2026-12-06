@@ -26,5 +26,5 @@ If the file content changes, the hash value will change completely.
 Student ID: 23217468
 Student: Zhan Yiping (전일평)
 Course: Java Programming
-Professor: Dongwan Seo (서동만 교수님 / 徐东满)
+Professor: Dongwan Seo (서동만 교수님 / 徐东万)
 Submission Date: 2026-12-06
